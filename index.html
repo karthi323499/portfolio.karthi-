@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Karthikeyan G | Portfolio</title>
+<title>Karthikeyan G | Engineering Portfolio</title>
 
 <style>
 * {
@@ -45,7 +45,8 @@ nav {
 nav ul {
     display: flex;
     list-style: none;
-    gap: 25px;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 nav ul li a {
@@ -58,8 +59,6 @@ nav ul li a {
 nav ul li a:hover {
     color: #65e2d0;
 }
-
-/* HOME */
 
 .hero {
     min-height: 90vh;
@@ -96,13 +95,12 @@ nav ul li a:hover {
 .hero p {
     color: #b5c2d3;
     margin-bottom: 30px;
-    max-width: 650px;
 }
 
 .btn {
     display: inline-block;
     background: #65e2d0;
-    color: #08131c;
+    color: #08131c !important;
     padding: 12px 25px;
     border-radius: 6px;
     text-decoration: none;
@@ -114,8 +112,6 @@ nav ul li a:hover {
     background: #ffffff;
     transform: translateY(-3px);
 }
-
-/* GENERAL SECTIONS */
 
 section:not(.hero) {
     padding: 80px 10%;
@@ -133,8 +129,6 @@ section p {
     margin-bottom: 15px;
 }
 
-/* CARDS */
-
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -147,6 +141,7 @@ section p {
     border: 1px solid #26364b;
     border-radius: 12px;
     transition: 0.3s;
+    overflow-wrap: anywhere;
 }
 
 .card:hover {
@@ -163,19 +158,49 @@ section p {
     font-size: 14px;
 }
 
-.card a {
+.card a:not(.btn) {
     color: #65e2d0;
     text-decoration: none;
     font-weight: bold;
 }
 
-/* EDUCATION */
+.card a:hover {
+    text-decoration: underline;
+}
 
 .education-card {
     margin-bottom: 20px;
 }
 
-/* CONTACT */
+/* RESUME SECTION */
+
+.resume-card {
+    max-width: 550px;
+    margin: auto;
+    text-align: center;
+}
+
+.resume-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+/* CERTIFICATE SECTION */
+
+.certificate-card {
+    text-align: center;
+}
+
+.certificate-icon {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.certificate-card .btn {
+    margin-top: 10px;
+    font-size: 13px;
+    padding: 9px 17px;
+}
 
 .contact-box {
     text-align: center;
@@ -190,8 +215,6 @@ section p {
     margin: 15px 0;
 }
 
-/* FOOTER */
-
 footer {
     text-align: center;
     background: #101a2b;
@@ -201,8 +224,6 @@ footer {
     font-size: 13px;
 }
 
-/* MOBILE RESPONSIVE */
-
 @media (max-width: 650px) {
     nav {
         flex-direction: column;
@@ -210,7 +231,6 @@ footer {
     }
 
     nav ul {
-        flex-wrap: wrap;
         justify-content: center;
         gap: 12px;
     }
@@ -229,21 +249,26 @@ footer {
 <body>
 
 <!-- NAVIGATION -->
+
 <header>
 <nav>
     <div class="logo">KG.</div>
+
     <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#certificates">Certificates</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
 </nav>
 </header>
 
 <!-- HOME -->
+
 <section class="hero" id="home">
 <div class="hero-content">
 
@@ -267,6 +292,7 @@ footer {
 </section>
 
 <!-- ABOUT -->
+
 <section id="about">
 
 <h2 class="heading">About Me</h2>
@@ -290,6 +316,7 @@ To become a skilled Chemical Engineer and explore entrepreneurship.
 </section>
 
 <!-- SKILLS -->
+
 <section id="skills">
 
 <h2 class="heading">My Technical Skills</h2>
@@ -329,6 +356,7 @@ To become a skilled Chemical Engineer and explore entrepreneurship.
 </section>
 
 <!-- PROJECTS -->
+
 <section id="projects">
 
 <h2 class="heading">My Projects</h2>
@@ -341,9 +369,8 @@ To become a skilled Chemical Engineer and explore entrepreneurship.
 A low-cost thermal monitoring system concept using ESP32
 and temperature sensors to monitor environmental conditions.
 </p>
-<a href="https://github.com/karthi323499" target="_blank">
-View GitHub →
-</a>
+<a href="https://github.com/karthi323499"
+target="_blank">View GitHub →</a>
 </div>
 
 <div class="card">
@@ -374,6 +401,7 @@ temperatures and explore green spaces to reduce urban heat.
 </section>
 
 <!-- EDUCATION -->
+
 <section id="education">
 
 <h2 class="heading">Education</h2>
@@ -404,7 +432,132 @@ temperatures and explore green spaces to reduce urban heat.
 </div>
 </section>
 
+<!-- RESUME -->
+
+<section id="resume">
+
+<h2 class="heading">My Resume</h2>
+
+<div class="cards">
+
+<div class="card resume-card">
+
+<div class="resume-icon">📄</div>
+
+<h3>Professional Resume</h3>
+
+<p>Karthikeyan G</p>
+<p>B.E. Chemical Engineering | KPRIET</p>
+<p>My education, technical skills and project experience.</p>
+
+<a class="btn"
+href="Karthikeyan_G_Professional_Resume_Two_Pages.pdf"
+target="_blank">
+View Resume ↗
+</a>
+
+<br><br>
+
+<a class="btn"
+href="Karthikeyan_G_Professional_Resume_Two_Pages.pdf"
+download>
+Download Resume ↓
+</a>
+
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+
+<section id="certificates">
+
+<h2 class="heading">My Certificates</h2>
+
+<p style="text-align:center;">
+My learning journey, certifications and participation.
+</p>
+
+<div class="cards">
+
+<div class="card certificate-card">
+<div class="certificate-icon">🏆</div>
+<h3>Cloud Computing</h3>
+<p>Cloud Computing Certificate</p>
+<a class="btn"
+href="cloud%20computing%20cert%20%281%29.pdf"
+target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card certificate-card">
+<div class="certificate-icon">🤖</div>
+<h3>Artificial Intelligence</h3>
+<p>AI Certificate</p>
+<a class="btn"
+href="AI%20cert.pdf"
+target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card certificate-card">
+<div class="certificate-icon">🌱</div>
+<h3>IGEN Green Day</h3>
+<p>Green Day Certificate</p>
+<a class="btn"
+href="IGEN%20GreenDay%20Certificate%20-%201.pdf"
+target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card certificate-card">
+<div class="certificate-icon">🎓</div>
+<h3>E-Council Workshop</h3>
+<p>Workshop Certificate</p>
+<a class="btn"
+href="e%20council%20work%20shop.pdf"
+target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card certificate-card">
+<div class="certificate-icon">📚</div>
+<h3>Product Understanding</h3>
+<p>Learning Certificate</p>
+<a class="btn"
+href="product%20understanding.pdf"
+target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card certificate-card">
+<div class="certificate-icon">💻</div>
+<h3>Webinar Certificate</h3>
+<p>Webinar Participation</p>
+<a class="btn"
+href="webinar.pdf"
+target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card certificate-card">
+<div class="certificate-icon">🌐</div>
+<h3>Webinar 24</h3>
+<p>Webinar Certificate</p>
+<a class="btn"
+href="webinar%2024.pdf"
+target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card certificate-card">
+<div class="certificate-icon">🏅</div>
+<h3>Expo Participation</h3>
+<p>Participation Certificate</p>
+<a class="btn"
+href="Participation%20Certificate%20expo.pdf"
+target="_blank">View Certificate ↗</a>
+</div>
+
+</div>
+</section>
+
 <!-- CONTACT -->
+
 <section id="contact">
 
 <h2 class="heading">Contact Me</h2>
@@ -415,29 +568,27 @@ temperatures and explore green spaces to reduce urban heat.
 
 <p>
 GitHub:
-<a href="https://github.com/karthi323499" target="_blank">
-My GitHub Profile
-</a>
+<a href="https://github.com/karthi323499"
+target="_blank">My GitHub Profile</a>
 </p>
 
 <p>
 LinkedIn:
-<a href="https://www.linkedin.com/" target="_blank">
-My LinkedIn
-</a>
+<a href="https://www.linkedin.com/"
+target="_blank">My LinkedIn</a>
 </p>
 
 <p>
 Email:
 <a href="mailto:YOUR_EMAIL@example.com">
-YOUR_EMAIL@example.com
-</a>
+YOUR_EMAIL@example.com</a>
 </p>
 
 </div>
 </section>
 
 <!-- FOOTER -->
+
 <footer>
 <p>© 2026 Karthikeyan G | Personal Digital Portfolio</p>
 <p>Engineering | Technology | Sustainability</p>
